@@ -1,0 +1,9 @@
+{
+  "id": "rat_mission_fix",
+  "name": "RAT Mission Fix",
+  "author": "NexusDev",
+  "utility": "true",
+  "version": "1.0.0",
+  "description": "Compatibility patch that provides base game mission resources at the mod level. Fixes 'Error loading turningthetables descriptor.json resource not found' crash when Random Assortment of Things is enabled alongside many mods.",
+  "gameVersion": "0.98a-RC7"
+}
